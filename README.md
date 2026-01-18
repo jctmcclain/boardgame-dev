@@ -1,5 +1,12 @@
 # 15 Week Game Development Plan 
 
+## Need items
+* 3-D print 
+- [ ] - 4 meeples per game board 
+- [ ] - 2 cubes per player - HP / Attack enhance 
+- [ ] - circle disks 1 per each location on game board (tbd)
+- [ ] - circle disks 1 per each character (tbd) 
+
 ## Research
 
 | **Item**      | **Description**                           | 
