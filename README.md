@@ -1,9 +1,11 @@
 # 15 Week Game Development Plan 
 
 ## Need items
-* 3-D print 
-- [ ] - 4 meeples per game board 
-- [ ] - 2 cubes per player - HP / Attack enhance 
+* 3-D print
+  ***This would be a great into to how 3D printing works***
+- [ ] - 4 meeples per game board - [Printable - Meeple](https://www.printables.com/model/65798-meeple-and-chalk-outline-of-a-meeple)
+- [ ] - 2 cubes per player - HP / Attack enhance
+* Game tokens
 - [ ] - circle disks 1 per each location on game board (tbd)
 - [ ] - circle disks 1 per each character (tbd) 
 
