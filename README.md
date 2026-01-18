@@ -1,13 +1,25 @@
 # 15 Week Game Development Plan 
 
-## Need items
+## Needed - Statton Support
 * 3-D print
   ***This would be a great into to how 3D printing works***
 - [ ] - 4 meeples per game board - [Printable - Meeple](https://www.printables.com/model/65798-meeple-and-chalk-outline-of-a-meeple)
 - [ ] - 2 cubes per player - HP / Attack enhance
+
 * Game tokens
 - [ ] - circle disks 1 per each location on game board (tbd)
-- [ ] - circle disks 1 per each character (tbd) 
+- [ ] - circle disks 1 per each character (tbd)
+
+## Potential Game Publishing System
+* Location template
+ - [ ] - Format to print locations handbook
+
+* Card template
+- [ ] - Card Design
+- [ ] - Format to print cards
+
+* Player mat
+- [ ] - Determine if party members should have roles / abilities 
 
 ## Research
 
@@ -30,7 +42,12 @@
 - [ ] - Imagery  
 - [ ] - Geospatial information 
 - [ ] - Maps of location 
-- [ ] - Board (map) placement 
+- [ ] - Board (map) - Site placement
+- [ ] - Locations - Bonuses / Penalties 
+
+### Sprint 1 Outputs
+- [ ] - Board layout
+- [ ] - Location Narratives
 
 ## Sprint 2
 
@@ -44,6 +61,11 @@
 * Develop narratives for “actors”  
 - [ ] - Imagery
 - [ ] - Cards
+
+### Sprint 2 Outputs
+- [ ] - Card layouts
+- [ ] - Character Narratives
+- [ ] - Encounter Positive or Nagative
 
 ## Sprint 3
 
