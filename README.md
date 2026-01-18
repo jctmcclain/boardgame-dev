@@ -8,29 +8,46 @@
 | Week 1, 2     | Locations & Historic Figures tied to Classroom Lecture |
 | Week 3        | Introduce the project concept/templates    |
 
-## Sprint 2
+## Sprint 1
 
 | **Item**      | **Description**                           | 
 | ------------- | ----------------------------------------- |
 | **Sprint 1**  | **Location Sprint**                       | 
-| Week 4, 5, 6  | 1 Week Plan  - 2 Week Develop             |
-| Week 7        | Review and Revise                         |
+| Week 4, 5, 6  | 1 Week Plan  - 2 Week Develop            |
+| Week 7        | Review and Revise                        |
 
-### Deliverables 
-* Develop narratives for “actors”  
-- [ ] - Location Imagery  
-  * Geospatial information 
-  * Maps of location 
-  * Board (map) placement
+### Sprint 1 Deliverables
+* Develop narratives for locations 
+- [ ] - Imagery  
+- [ ] - Geospatial information 
+- [ ] - Maps of location 
+- [ ] - Board (map) placement 
 
-## Sprint 3
+## Sprint 2
 
 | **Item**      | **Description**                           | 
 | ------------- | ----------------------------------------- |
-| **Sprint 3**  | **Character Sprint**                      | 
-| Week 8, 9, 10 | 1 Week Plan  - 2 Week Develop             |
-| Week 11       | Review and Revise                         |
+| **Sprint 2**  | **Characters and Beings Sprint**                       | 
+| Week 8, 9, 10  | 1 Week Plan  - 2 Week Develop            |
+| Week 11        | Review and Revise                        |
 
-### Deliverables
-* Develop narratives for “actors”
-  - 
+### Sprint 2 Deliverables 
+* Develop narratives for “actors”  
+- [ ] - Imagery
+- [ ] - Cards
+
+## Sprint 3
+
+| **Item**       | **Description**                           | 
+| -------------- | ----------------------------------------- |
+| **Sprint 3**   | **Game Mechanics**                        | 
+| Week 12, 13, 14| 1 Week Plan  - 2 Week Develop             |
+| Week 15        | Play Game!                                |
+
+***(suggest week 14 as an optimist end date but week 15 as a buffer)*** 
+
+### Sprint 3 Deliverables
+* Meld the game Location + Actors into game – test drive game 
+
+
+ 
