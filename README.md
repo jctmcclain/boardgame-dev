@@ -1,5 +1,8 @@
 # 15 Week Game Development Plan 
 
+# Statton Learning Commons - Office of Digital Literacy
+***(For ODL use only)***
+
 ## Needed - Statton Support
 * 3-D print
   ***This would be a great into to how 3D printing works***
@@ -20,6 +23,9 @@
 
 * Player mat
 - [ ] - Determine if party members should have roles / abilities 
+
+# Course Plan
+***(Class use)***
 
 ## Research
 
