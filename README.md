@@ -47,7 +47,7 @@
 ***(suggest week 14 as an optimist end date but week 15 as a buffer)*** 
 
 ### Sprint 3 Deliverables
-* Meld the game Location + Actors into game – test drive game 
+- [ ] - Meld the game Location + Actors into game – test drive game 
 
 
  
