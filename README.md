@@ -18,7 +18,7 @@
 
 ### Deliverables 
 * Develop narratives for “actors”  
--[ ] - Location Imagery  
+- [ ] - Location Imagery  
   * Geospatial information 
   * Maps of location 
   * Board (map) placement
